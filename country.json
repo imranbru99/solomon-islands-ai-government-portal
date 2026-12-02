@@ -1,0 +1,1036 @@
+{
+  "name": "Solomon Islands",
+  "slug": "solomon-islands",
+  "iso2": "SB",
+  "accent": "#0051BA",
+  "capital": "Honiara",
+  "officialName": "Solomon Islands",
+  "tagline": "Honiara desks for provinces, wards and the National Parliament",
+  "population": "≈720,000",
+  "departmentsOnline": 16,
+  "languages": [
+    "English",
+    "Solomon Islands Pijin"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Uses Solomon Islands ministry names from the Honiara cabinet",
+    "Separates provincial wards from Honiara City Council",
+    "Covers fisheries, forestry and lands as distinct desks"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "foreign",
+    "police",
+    "infrastructure"
+  ],
+  "nationalFocus": "Provincial health services, senior secondary selection, and lands records for perpetual and fixed-term estates.",
+  "geo": {
+    "levels": [
+      "Province",
+      "Ward",
+      "Village"
+    ],
+    "regions": [
+      {
+        "name": "Honiara City",
+        "districts": [
+          {
+            "name": "Nggosi",
+            "areas": [
+              "Nggosi",
+              "Mbokona"
+            ]
+          },
+          {
+            "name": "Vavaea",
+            "areas": [
+              "Vavaea",
+              "Vuhokesa"
+            ]
+          },
+          {
+            "name": "Panatina",
+            "areas": [
+              "Panatina",
+              "Kola'a"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Guadalcanal Province",
+        "districts": [
+          {
+            "name": "Tandai",
+            "areas": [
+              "Tandai",
+              "Boneghe"
+            ]
+          },
+          {
+            "name": "Malango",
+            "areas": [
+              "Malango",
+              "Betilongo"
+            ]
+          },
+          {
+            "name": "Saghalu",
+            "areas": [
+              "Saghalu",
+              "Wanderer Bay"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Malaita Province",
+        "districts": [
+          {
+            "name": "Aoke/Langalanga",
+            "areas": [
+              "Auki",
+              "Langalanga"
+            ]
+          },
+          {
+            "name": "West Kwara'ae",
+            "areas": [
+              "West Kwara'ae",
+              "Bina"
+            ]
+          },
+          {
+            "name": "Lau/Mbaelelea",
+            "areas": [
+              "Lau",
+              "Mbaelelea"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Western Province (Solomon Islands)",
+        "districts": [
+          {
+            "name": "Gizo",
+            "areas": [
+              "Gizo",
+              "Vella Lavella"
+            ]
+          },
+          {
+            "name": "Marovo",
+            "areas": [
+              "Seghe",
+              "Munda"
+            ]
+          },
+          {
+            "name": "Ranongga/Simbo",
+            "areas": [
+              "Ranongga",
+              "Simbo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Isabel Province",
+        "districts": [
+          {
+            "name": "Maringe",
+            "areas": [
+              "Buala",
+              "Maringe"
+            ]
+          },
+          {
+            "name": "Hograno",
+            "areas": [
+              "Hograno",
+              "Kia"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Makira-Ulawa Province",
+        "districts": [
+          {
+            "name": "Central Makira",
+            "areas": [
+              "Kirakira",
+              "Wango"
+            ]
+          },
+          {
+            "name": "Ulawa",
+            "areas": [
+              "Ulawa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Temotu Province",
+        "districts": [
+          {
+            "name": "Temotu Pele",
+            "areas": [
+              "Lata",
+              "Nendo"
+            ]
+          },
+          {
+            "name": "Temotu Nende",
+            "areas": [
+              "Duff Islands"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Central Province (Solomon Islands)",
+        "districts": [
+          {
+            "name": "Ngella",
+            "areas": [
+              "Tulagi",
+              "Buena Vista"
+            ]
+          },
+          {
+            "name": "Savo",
+            "areas": [
+              "Savo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Choiseul Province",
+        "districts": [
+          {
+            "name": "North West Choiseul",
+            "areas": [
+              "Taro",
+              "Wagina"
+            ]
+          },
+          {
+            "name": "South Choiseul",
+            "areas": [
+              "South Choiseul"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rennell and Bellona Province",
+        "districts": [
+          {
+            "name": "Rennell",
+            "areas": [
+              "Tigoa"
+            ]
+          },
+          {
+            "name": "Bellona",
+            "areas": [
+              "Bellona"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary democracy and Commonwealth realm. The National Parliament elects the prime minister, and a governor-general represents the monarch.",
+  "executive": "Checked 2 December 2026: King Charles III is head of state, represented by the governor-general. Matthew Wale has been prime minister since May 2026, after the National Parliament elected him to succeed Jeremiah Manele.",
+  "repoDescription": "Citizen desk for Solomon Islands following the Honiara cabinet under Prime Minister Matthew Wale, including health, education, lands and fisheries ministries. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://solomons.gov.sb/",
+    "https://www.parliament.gov.sb/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health and Medical Services",
+      "icon": "Stethoscope",
+      "description": "The ministry runs the National Referral Hospital in Honiara, provincial hospitals and clinics, and the public-health programmes for malaria, immunisation and rural nursing.",
+      "services": [
+        {
+          "name": "National Referral Hospital referral",
+          "description": "Ask a provincial hospital for a referral to the National Referral Hospital in Honiara."
+        },
+        {
+          "name": "Provincial clinic card",
+          "description": "Request a clinic record from the provincial health service that covers the ward."
+        },
+        {
+          "name": "Malaria programme follow-up",
+          "description": "Follow a malaria diagnosis and treatment note issued by a government clinic."
+        }
+      ],
+      "commonIssues": [
+        "National Referral Hospital referral does not show the applicant in Solomon Islands",
+        "Provincial clinic card was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health and Medical Services record"
+      ],
+      "documentTips": [
+        "Start National Referral Hospital referral only after the identity document matches the spelling held by Ministry of Health and Medical Services.",
+        "Keep the receipt for Provincial clinic card; local counters in Solomon Islands ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File National Referral Hospital referral",
+          "steps": [
+            {
+              "title": "Confirm National Referral Hospital referral",
+              "body": "Check that Ministry of Health and Medical Services is the body that accepts National Referral Hospital referral for a resident of Solomon Islands, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for National Referral Hospital referral. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit National Referral Hospital referral and save the reference number. Use it if you later ask about Malaria programme follow-up."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education and Human Resources Development",
+      "icon": "GraduationCap",
+      "description": "Schools, teacher posting, senior secondary selection and the Solomon Islands National University relationship are steered by this ministry from Honiara.",
+      "services": [
+        {
+          "name": "Senior secondary selection",
+          "description": "Follow the ministry selection list for a place in a national secondary school."
+        },
+        {
+          "name": "Teacher posting query",
+          "description": "Ask the ministry where a teacher has been posted for the school year."
+        },
+        {
+          "name": "School grant return",
+          "description": "Submit the grant return a school must file with the provincial education authority."
+        }
+      ],
+      "commonIssues": [
+        "Senior secondary selection does not show the applicant in Solomon Islands",
+        "Teacher posting query was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education and Human Resources Development record"
+      ],
+      "documentTips": [
+        "Start Senior secondary selection only after the identity document matches the spelling held by Ministry of Education and Human Resources Development.",
+        "Keep the receipt for Teacher posting query; local counters in Solomon Islands ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Senior secondary selection",
+          "steps": [
+            {
+              "title": "Confirm Senior secondary selection",
+              "body": "Check that Ministry of Education and Human Resources Development is the body that accepts Senior secondary selection for a resident of Solomon Islands, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Senior secondary selection. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Senior secondary selection and save the reference number. Use it if you later ask about School grant return."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance and Treasury",
+      "icon": "Banknote",
+      "description": "The national budget, customs and inland revenue, and payments to provincial governments are managed by the Ministry of Finance and Treasury.",
+      "services": [
+        {
+          "name": "Inland revenue TIN",
+          "description": "Register for a tax identification number with inland revenue."
+        },
+        {
+          "name": "Customs entry",
+          "description": "Lodge an import entry with Solomon Islands customs."
+        },
+        {
+          "name": "Provincial grant warrant",
+          "description": "Track a provincial service grant released by the treasury."
+        }
+      ],
+      "commonIssues": [
+        "Inland revenue TIN does not show the applicant in Solomon Islands",
+        "Customs entry was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance and Treasury record"
+      ],
+      "documentTips": [
+        "Start Inland revenue TIN only after the identity document matches the spelling held by Ministry of Finance and Treasury.",
+        "Keep the receipt for Customs entry; local counters in Solomon Islands ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inland revenue TIN",
+          "steps": [
+            {
+              "title": "Confirm Inland revenue TIN",
+              "body": "Check that Ministry of Finance and Treasury is the body that accepts Inland revenue TIN for a resident of Solomon Islands, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Inland revenue TIN. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Inland revenue TIN and save the reference number. Use it if you later ask about Provincial grant warrant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs and External Trade",
+      "icon": "Globe",
+      "description": "Diplomatic relations, regional organisations and external trade policy are handled by this ministry. Travel documents are coordinated with the immigration function.",
+      "services": [
+        {
+          "name": "Consular help abroad",
+          "description": "Ask a Solomon Islands mission for help after a lost travel document."
+        },
+        {
+          "name": "External trade query",
+          "description": "Ask which licence an export of a controlled product needs."
+        },
+        {
+          "name": "Protocol for a visiting mission",
+          "description": "Find the protocol office for an official visit to Honiara."
+        }
+      ],
+      "commonIssues": [
+        "Consular help abroad does not show the applicant in Solomon Islands",
+        "External trade query was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Affairs and External Trade record"
+      ],
+      "documentTips": [
+        "Start Consular help abroad only after the identity document matches the spelling held by Ministry of Foreign Affairs and External Trade.",
+        "Keep the receipt for External trade query; local counters in Solomon Islands ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular help abroad",
+          "steps": [
+            {
+              "title": "Confirm Consular help abroad",
+              "body": "Check that Ministry of Foreign Affairs and External Trade is the body that accepts Consular help abroad for a resident of Solomon Islands, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular help abroad. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular help abroad and save the reference number. Use it if you later ask about Protocol for a visiting mission."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "police",
+      "name": "Ministry of Police, National Security and Correctional Services",
+      "icon": "Shield",
+      "description": "The Royal Solomon Islands Police Force and correctional services report through this ministry, which is separate from the justice ministry that handles courts.",
+      "services": [
+        {
+          "name": "Police report number",
+          "description": "Obtain a report number from the Royal Solomon Islands Police Force for an incident."
+        },
+        {
+          "name": "Police clearance",
+          "description": "Request a police clearance certificate for employment or study."
+        },
+        {
+          "name": "Correctional visit booking",
+          "description": "Book a visit to a correctional centre through the published rules."
+        }
+      ],
+      "commonIssues": [
+        "Police report number does not show the applicant in Solomon Islands",
+        "Police clearance was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Police, National Security and Correctional Services record"
+      ],
+      "documentTips": [
+        "Start Police report number only after the identity document matches the spelling held by Ministry of Police, National Security and Correctional Services.",
+        "Keep the receipt for Police clearance; local counters in Solomon Islands ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Police report number",
+          "steps": [
+            {
+              "title": "Confirm Police report number",
+              "body": "Check that Ministry of Police, National Security and Correctional Services is the body that accepts Police report number for a resident of Solomon Islands, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Police report number. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Police report number and save the reference number. Use it if you later ask about Correctional visit booking."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "infrastructure",
+      "name": "Ministry of Infrastructure Development",
+      "icon": "Bus",
+      "description": "Roads, wharves, government buildings and transport works outside the provincial grant are the infrastructure ministry's field.",
+      "services": [
+        {
+          "name": "Road works notice",
+          "description": "Read a notice for works on a national road in a named province."
+        },
+        {
+          "name": "Wharf use request",
+          "description": "Ask about access to a government wharf for inter-island shipping."
+        },
+        {
+          "name": "Building standards query",
+          "description": "Ask which building standard applies to a government or public project."
+        }
+      ],
+      "commonIssues": [
+        "Road works notice does not show the applicant in Solomon Islands",
+        "Wharf use request was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Infrastructure Development record"
+      ],
+      "documentTips": [
+        "Start Road works notice only after the identity document matches the spelling held by Ministry of Infrastructure Development.",
+        "Keep the receipt for Wharf use request; local counters in Solomon Islands ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Road works notice",
+          "steps": [
+            {
+              "title": "Confirm Road works notice",
+              "body": "Check that Ministry of Infrastructure Development is the body that accepts Road works notice for a resident of Solomon Islands, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Road works notice. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Road works notice and save the reference number. Use it if you later ask about Building standards query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture and Livestock",
+      "icon": "Wheat",
+      "description": "Extension, coconut and cocoa programmes, and livestock movement rules are delivered by this ministry through provincial agriculture offices.",
+      "services": [
+        {
+          "name": "Cocoa or coconut extension visit",
+          "description": "Request an extension visit for a cocoa or coconut block."
+        },
+        {
+          "name": "Livestock movement note",
+          "description": "Obtain a movement note before moving cattle or pigs between wards."
+        },
+        {
+          "name": "Plant pest report",
+          "description": "Report a plant pest to the provincial agriculture office."
+        }
+      ],
+      "commonIssues": [
+        "Cocoa or coconut extension visit does not show the applicant in Solomon Islands",
+        "Livestock movement note was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Agriculture and Livestock record"
+      ],
+      "documentTips": [
+        "Start Cocoa or coconut extension visit only after the identity document matches the spelling held by Ministry of Agriculture and Livestock.",
+        "Keep the receipt for Livestock movement note; local counters in Solomon Islands ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cocoa or coconut extension visit",
+          "steps": [
+            {
+              "title": "Confirm Cocoa or coconut extension visit",
+              "body": "Check that Ministry of Agriculture and Livestock is the body that accepts Cocoa or coconut extension visit for a resident of Solomon Islands, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Cocoa or coconut extension visit. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Cocoa or coconut extension visit and save the reference number. Use it if you later ask about Plant pest report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fisheries",
+      "name": "Ministry of Fisheries and Marine Resources",
+      "icon": "Fish",
+      "description": "Inshore and offshore fishing licences, community marine managed areas and the ministry's compliance work sit here, separate from forestry.",
+      "services": [
+        {
+          "name": "Inshore fishing licence",
+          "description": "Apply for an inshore fishing licence for a vessel based in a province."
+        },
+        {
+          "name": "Community fishery notice",
+          "description": "Read a community fisheries management notice for a reef or passage."
+        },
+        {
+          "name": "Export permit for marine product",
+          "description": "Ask for the permit required before a marine product is exported."
+        }
+      ],
+      "commonIssues": [
+        "Inshore fishing licence does not show the applicant in Solomon Islands",
+        "Community fishery notice was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Fisheries and Marine Resources record"
+      ],
+      "documentTips": [
+        "Start Inshore fishing licence only after the identity document matches the spelling held by Ministry of Fisheries and Marine Resources.",
+        "Keep the receipt for Community fishery notice; local counters in Solomon Islands ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inshore fishing licence",
+          "steps": [
+            {
+              "title": "Confirm Inshore fishing licence",
+              "body": "Check that Ministry of Fisheries and Marine Resources is the body that accepts Inshore fishing licence for a resident of Solomon Islands, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Inshore fishing licence. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Inshore fishing licence and save the reference number. Use it if you later ask about Export permit for marine product."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "forestry",
+      "name": "Ministry of Forestry and Research",
+      "icon": "Trees",
+      "description": "Timber rights, felling licences and research on forests are handled by the forestry ministry, not by the agriculture or environment desks.",
+      "services": [
+        {
+          "name": "Felling licence",
+          "description": "Apply for a felling licence over a concession or customary land with a timber-rights process."
+        },
+        {
+          "name": "Timber export monitoring",
+          "description": "File the monitoring papers required before logs leave a province."
+        },
+        {
+          "name": "Forest research request",
+          "description": "Ask the ministry's research arm about a species or plot."
+        }
+      ],
+      "commonIssues": [
+        "Felling licence does not show the applicant in Solomon Islands",
+        "Timber export monitoring was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Forestry and Research record"
+      ],
+      "documentTips": [
+        "Start Felling licence only after the identity document matches the spelling held by Ministry of Forestry and Research.",
+        "Keep the receipt for Timber export monitoring; local counters in Solomon Islands ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Felling licence",
+          "steps": [
+            {
+              "title": "Confirm Felling licence",
+              "body": "Check that Ministry of Forestry and Research is the body that accepts Felling licence for a resident of Solomon Islands, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Felling licence. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Felling licence and save the reference number. Use it if you later ask about Forest research request."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "commerce",
+      "name": "Ministry of Commerce, Industry, Labour and Immigration",
+      "icon": "Briefcase",
+      "description": "Business registration, labour complaints and immigration permits are grouped in this ministry in Honiara.",
+      "services": [
+        {
+          "name": "Company registration",
+          "description": "Register a company with the registry the ministry supervises."
+        },
+        {
+          "name": "Work permit",
+          "description": "Apply for a work permit for a foreign employee."
+        },
+        {
+          "name": "Labour complaint",
+          "description": "Lodge a complaint about unpaid wages with the labour division."
+        }
+      ],
+      "commonIssues": [
+        "Company registration does not show the applicant in Solomon Islands",
+        "Work permit was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Commerce, Industry, Labour and Immigration record"
+      ],
+      "documentTips": [
+        "Start Company registration only after the identity document matches the spelling held by Ministry of Commerce, Industry, Labour and Immigration.",
+        "Keep the receipt for Work permit; local counters in Solomon Islands ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Company registration",
+          "steps": [
+            {
+              "title": "Confirm Company registration",
+              "body": "Check that Ministry of Commerce, Industry, Labour and Immigration is the body that accepts Company registration for a resident of Solomon Islands, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Company registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Company registration and save the reference number. Use it if you later ask about Labour complaint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lands",
+      "name": "Ministry of Lands, Housing and Survey",
+      "icon": "Home",
+      "description": "Perpetual estate, fixed-term estate and the survey plans that provincial lands officers use are recorded under this ministry.",
+      "services": [
+        {
+          "name": "Perpetual estate search",
+          "description": "Search the perpetual estate record for a parcel in Honiara or a province."
+        },
+        {
+          "name": "Fixed-term estate application",
+          "description": "Apply for a fixed-term estate over land the commissioner can offer."
+        },
+        {
+          "name": "Survey plan lodgement",
+          "description": "Lodge a survey plan with the survey division before a transfer."
+        }
+      ],
+      "commonIssues": [
+        "Perpetual estate search does not show the applicant in Solomon Islands",
+        "Fixed-term estate application was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Lands, Housing and Survey record"
+      ],
+      "documentTips": [
+        "Start Perpetual estate search only after the identity document matches the spelling held by Ministry of Lands, Housing and Survey.",
+        "Keep the receipt for Fixed-term estate application; local counters in Solomon Islands ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Perpetual estate search",
+          "steps": [
+            {
+              "title": "Confirm Perpetual estate search",
+              "body": "Check that Ministry of Lands, Housing and Survey is the body that accepts Perpetual estate search for a resident of Solomon Islands, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Perpetual estate search. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Perpetual estate search and save the reference number. Use it if you later ask about Survey plan lodgement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mines",
+      "name": "Ministry of Mines, Energy and Rural Electrification",
+      "icon": "Zap",
+      "description": "Mineral licences, energy policy and rural electrification projects are this ministry's work across the provinces.",
+      "services": [
+        {
+          "name": "Prospecting licence",
+          "description": "Apply for a prospecting licence over a named area."
+        },
+        {
+          "name": "Rural electrification project",
+          "description": "Ask about a rural electrification project planned for a ward."
+        },
+        {
+          "name": "Petroleum storage query",
+          "description": "Ask which approval a fuel storage site needs."
+        }
+      ],
+      "commonIssues": [
+        "Prospecting licence does not show the applicant in Solomon Islands",
+        "Rural electrification project was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Mines, Energy and Rural Electrification record"
+      ],
+      "documentTips": [
+        "Start Prospecting licence only after the identity document matches the spelling held by Ministry of Mines, Energy and Rural Electrification.",
+        "Keep the receipt for Rural electrification project; local counters in Solomon Islands ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Prospecting licence",
+          "steps": [
+            {
+              "title": "Confirm Prospecting licence",
+              "body": "Check that Ministry of Mines, Energy and Rural Electrification is the body that accepts Prospecting licence for a resident of Solomon Islands, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Prospecting licence. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Prospecting licence and save the reference number. Use it if you later ask about Petroleum storage query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environment",
+      "name": "Ministry of Environment, Climate Change, Disaster Management and Meteorology",
+      "icon": "Leaf",
+      "description": "Environmental consents, disaster offices and the meteorological service are combined in this ministry.",
+      "services": [
+        {
+          "name": "Development consent",
+          "description": "Apply for development consent before a project that affects the environment."
+        },
+        {
+          "name": "Disaster assessment request",
+          "description": "Ask the national disaster office to assess damage in a ward after a cyclone or flood."
+        },
+        {
+          "name": "Met service warning",
+          "description": "Read a meteorological warning for a province before inter-island travel."
+        }
+      ],
+      "commonIssues": [
+        "Development consent does not show the applicant in Solomon Islands",
+        "Disaster assessment request was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Environment, Climate Change, Disaster Management and Meteorology record"
+      ],
+      "documentTips": [
+        "Start Development consent only after the identity document matches the spelling held by Ministry of Environment, Climate Change, Disaster Management and Meteorology.",
+        "Keep the receipt for Disaster assessment request; local counters in Solomon Islands ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Development consent",
+          "steps": [
+            {
+              "title": "Confirm Development consent",
+              "body": "Check that Ministry of Environment, Climate Change, Disaster Management and Meteorology is the body that accepts Development consent for a resident of Solomon Islands, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Development consent. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Development consent and save the reference number. Use it if you later ask about Met service warning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "provincial",
+      "name": "Ministry of Provincial Government and Institutional Strengthening",
+      "icon": "Building2",
+      "description": "Provincial assemblies, the provincial grant and ward development committees are supported by this ministry rather than by a generic local-government label.",
+      "services": [
+        {
+          "name": "Provincial grant question",
+          "description": "Ask how a provincial service grant is supposed to reach a ward."
+        },
+        {
+          "name": "Ward development committee",
+          "description": "Find the ward development committee recognised by the provincial assembly."
+        },
+        {
+          "name": "Provincial ordinance",
+          "description": "Read a provincial ordinance filed with the ministry."
+        }
+      ],
+      "commonIssues": [
+        "Provincial grant question does not show the applicant in Solomon Islands",
+        "Ward development committee was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Provincial Government and Institutional Strengthening record"
+      ],
+      "documentTips": [
+        "Start Provincial grant question only after the identity document matches the spelling held by Ministry of Provincial Government and Institutional Strengthening.",
+        "Keep the receipt for Ward development committee; local counters in Solomon Islands ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Provincial grant question",
+          "steps": [
+            {
+              "title": "Confirm Provincial grant question",
+              "body": "Check that Ministry of Provincial Government and Institutional Strengthening is the body that accepts Provincial grant question for a resident of Solomon Islands, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Provincial grant question. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Provincial grant question and save the reference number. Use it if you later ask about Provincial ordinance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice and Legal Affairs",
+      "icon": "Gavel",
+      "description": "The courts, the public solicitor and legal drafting sit with this ministry, separate from the police ministry.",
+      "services": [
+        {
+          "name": "Public solicitor request",
+          "description": "Ask the Public Solicitor's Office whether a case can be taken."
+        },
+        {
+          "name": "Court listing",
+          "description": "Find the listing for a magistrate's court circuit in a province."
+        },
+        {
+          "name": "Legal drafting query",
+          "description": "Ask the attorney general's chamber which office drafts a bill."
+        }
+      ],
+      "commonIssues": [
+        "Public solicitor request does not show the applicant in Solomon Islands",
+        "Court listing was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice and Legal Affairs record"
+      ],
+      "documentTips": [
+        "Start Public solicitor request only after the identity document matches the spelling held by Ministry of Justice and Legal Affairs.",
+        "Keep the receipt for Court listing; local counters in Solomon Islands ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Public solicitor request",
+          "steps": [
+            {
+              "title": "Confirm Public solicitor request",
+              "body": "Check that Ministry of Justice and Legal Affairs is the body that accepts Public solicitor request for a resident of Solomon Islands, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Public solicitor request. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Public solicitor request and save the reference number. Use it if you later ask about Legal drafting query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "women",
+      "name": "Ministry of Women, Youth, Children and Family Affairs",
+      "icon": "Users",
+      "description": "Programmes for women, youth and children, including community grants, are run by this ministry with provincial counterparts.",
+      "services": [
+        {
+          "name": "Community grant for a women's group",
+          "description": "Apply for a community grant published for a women's group."
+        },
+        {
+          "name": "Youth programme place",
+          "description": "Ask about a youth programme place in the province."
+        },
+        {
+          "name": "Child welfare referral",
+          "description": "Refer a child-welfare concern to the ministry's provincial channel."
+        }
+      ],
+      "commonIssues": [
+        "Community grant for a women's group does not show the applicant in Solomon Islands",
+        "Youth programme place was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Women, Youth, Children and Family Affairs record"
+      ],
+      "documentTips": [
+        "Start Community grant for a women's group only after the identity document matches the spelling held by Ministry of Women, Youth, Children and Family Affairs.",
+        "Keep the receipt for Youth programme place; local counters in Solomon Islands ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Community grant for a women's group",
+          "steps": [
+            {
+              "title": "Confirm Community grant for a women's group",
+              "body": "Check that Ministry of Women, Youth, Children and Family Affairs is the body that accepts Community grant for a women's group for a resident of Solomon Islands, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Community grant for a women's group. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Community grant for a women's group and save the reference number. Use it if you later ask about Child welfare referral."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
